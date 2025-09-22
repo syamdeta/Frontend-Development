@@ -29,6 +29,7 @@ It uses the **OpenWeatherMap API** and the **Browser Geolocation API** to delive
 ```bash
 git clone https://github.com/your-username/weather-dashboard.git
 cd weather-dashboard
+```
 
 2. Set up your API key
 
@@ -36,8 +37,10 @@ Sign up at OpenWeatherMap
  and get a free API key.
 
 Open script.js and replace the placeholder API key:
-
+```
 var API_KEY = 'YOUR_API_KEY_HERE';
+
+```
 
 3. Run the app
 
@@ -59,7 +62,4 @@ This project is licensed under the MIT License – feel free to use, modify, and
 
 👨‍💻 Author
 
-Developed by [Your Name] ✨
-
-
-Would you like me to also generate a **GitHub-friendly screenshot preview** (mockup) for your README so it loo
+Developed by Deta Syam 
