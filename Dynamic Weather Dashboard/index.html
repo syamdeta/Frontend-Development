@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p class="subtitle">Real-time weather for your location</p>
+        </header>
+
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Getting your location and weather data...</p>
+        </div>
+
+        <div id="error" class="error" style="display: none;">
+            <p id="error-message"></p>
+            <button id="retry-btn" onclick="initializeWeatherApp()">Try Again</button>
+        </div>
+
+        <div id="weather-content" class="weather-content" style="display: none;">
+            <!-- Current Weather Section -->
+            <div class="current-weather">
+                <div class="current-weather-main">
+                    <div class="temperature-section">
+                        <span id="current-temp" class="current-temp">--°</span>
+                        <div class="temperature-details">
+                            <span id="feels-like" class="feels-like">Feels like --°</span>
+                            <span id="temp-range" class="temp-range">H: --° L: --°</span>
+                        </div>
+                    </div>
+                    <div class="weather-description">
+                        <span id="weather-condition" class="weather-condition">Loading...</span>
+                        <span id="location" class="location">Getting location...</span>
+                    </div>
+                </div>
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Humidity</span>
+                        <span id="humidity" class="detail-value">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Wind Speed</span>
+                        <span id="wind-speed" class="detail-value">-- mph</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Pressure</span>
+                        <span id="pressure" class="detail-value">-- hPa</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5-Day Forecast Section -->
+            <div class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecast-container" class="forecast-container">
+                    <!-- Forecast items will be dynamically generated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
