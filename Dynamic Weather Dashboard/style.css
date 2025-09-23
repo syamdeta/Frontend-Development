@@ -210,18 +210,56 @@ header h1 {
     padding: 10px 0;
 }
 
+/* Sticky Note Style Forecast Items */
 .forecast-item {
-    background: white;
-    border-radius: 10px;
+    background: #fff68f; /* default sticky note yellow */
+    border-radius: 6px;
     padding: 20px;
     min-width: 140px;
     text-align: center;
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-    transition: transform 0.2s;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    transform: rotate(-2deg);
 }
 
+/* Different colors + tilt */
+.forecast-item:nth-child(2n) {
+    transform: rotate(2deg);
+    background: #ffd6a5; /* pastel orange */
+}
+.forecast-item:nth-child(3n) {
+    transform: rotate(-1.5deg);
+    background: #caffbf; /* pastel green */
+}
+.forecast-item:nth-child(4n) {
+    transform: rotate(1.5deg);
+    background: #9bf6ff; /* pastel blue */
+}
+.forecast-item:nth-child(5n) {
+    transform: rotate(-2deg);
+    background: #ffadad; /* pastel pink */
+}
+
+/* Hover effect */
 .forecast-item:hover {
-    transform: translateY(-4px);
+    transform: rotate(0deg) scale(1.05);
+    box-shadow: 4px 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+/* Pin effect */
+.forecast-item::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
 }
 
 .forecast-day {
@@ -255,7 +293,7 @@ header h1 {
 
 .forecast-description {
     font-size: 0.8rem;
-    color: #636e72;
+    color: #2d3436;
     margin-top: 8px;
     text-transform: capitalize;
 }
