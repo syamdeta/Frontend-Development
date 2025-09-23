@@ -55,8 +55,8 @@ This app uses the **OpenWeatherMap API** and the **Browser Geolocation API** to 
 
 📜 License
 
-This project is licensed under the MIT License – feel free to use, modify, and share.
+   - This project is licensed under the MIT License – feel free to use, modify, and share.
 
 👨‍💻 Author
 
-Developed by Deta Syam 
+   - Developed by Deta Syam 
