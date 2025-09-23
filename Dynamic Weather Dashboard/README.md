@@ -1,6 +1,6 @@
 # 🌦️ Dynamic Weather Dashboard 
 
-🔗 **Live Demo:** [Dynamic Weather Dashboard][(https://dynamic-weather-dashboard-ibm.netlify.app/)]
+🔗 **Live Demo:** [Dynamic Weather Dashboard](https://dynamic-weather-dashboard-ibm.netlify.app/)
 
 A responsive web application that shows real-time weather and a 5-day forecast for your current location.  
 This app uses the **OpenWeatherMap API** and the **Browser Geolocation API** to deliver accurate, location-based weather updates.
